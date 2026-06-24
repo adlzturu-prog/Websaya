@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buka File Google Drive</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #f9f9f9;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #1a73e8;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        .btn:hover {
+            background-color: #1557b0;
+        }
+    </style>
+    <script>
+        window.onload = function() {
+            window.location.href = "https://drive.google.com/file/d/1A0BD241E9Kdl9r7ERul_bjY8y7XMpcxe/view?usp=drivesdk";
+        };
+    </script>
+</head>
+<body>
+
+    <h2>Sedang membuka file...</h2>
+    <p>Jika file tidak terbuka otomatis dalam beberapa detik, silakan klik tombol di bawah ini:</p>
+    
+    <!-- Perbaikan: Menggunakan tag label link yang dihias seperti tombol -->
+    <a href="https://drive.google.com/file/d/1A0BD241E9Kdl9r7ERul_bjY8y7XMpcxe/view?usp=drivesdk" class="btn">
+        Buka File Manual
+    </a>
+
+</body>
+</html>
